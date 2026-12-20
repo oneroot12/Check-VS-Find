@@ -53,4 +53,5 @@ AI did not write any of the code provided nor did it write this README.md. Howev
 Creator of the proof mentioned:
 I do not know who exactly discovered the proofs mentioned in this repo, however, this is not something that is new and this proof had been proven before by other people. This is simply a different way of approaching the proof.
 
+Credits: Thanks a lot to Sabir Hussain and not a cow from the Discord "Whaledev" for giving me feedback to continue and upgrade the project!
 
