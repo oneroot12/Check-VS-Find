@@ -1,6 +1,6 @@
 # Check-VS-Find
 
-This is an experimental code that is meant to prove that checking one answer will always take about the same time no matter the scale of the problem.
+A experimental code that is meant to prove that checking one answer will always take about the same time no matter the scale of the problem.
 
 ## Goals
 
