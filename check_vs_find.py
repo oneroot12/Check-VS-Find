@@ -1,31 +1,27 @@
 import random
 import time
-N = 4
+N = 8
 code = f"{(random.choice(range(10 ** N))):0{N}}"
 
 
-def verify(guess):
-    if guess == code:
-        is_correct = True
-    else:
-        is_correct = False
-    return is_correct
+def verify(guess, code):
+    return guess == code
 
 
 def brute_force():
     tries = 0
     for i in range(10 ** N):
         guess = f"{i:0{N}d}"
-        answer = verify(guess)
-        tries = tries + 1
-        if answer == True:
+        answer = verify(guess, code)
+        tries += 1
+        if answer:
             break
     return tries
 
 
 def measure_times():
     start = time.perf_counter()
-    verify(code)
+    verify(code, code)
     verify_time = time.perf_counter() - start
 
     start = time.perf_counter()
@@ -41,4 +37,5 @@ def measure_times():
         f"The number of tries the machine made to find the code was {tries}.")
 
 
-measure_times()
+if __name__ == "__main__":
+    measure_times()
