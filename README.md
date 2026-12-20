@@ -48,7 +48,7 @@ The experiments run on my computer prove that guessing one by one (brute-forcing
 ## Extras
 
 Use of AI:
-AI did not write any of the code provided nor did it write this README.md. However, it did help to find grammatical errors in this document, guide while writing code and fact-check everything.
+AI did not write any of the code provided nor did it write this README.md. However, it did help to find grammatical errors in this document, guide while writing code, fact-check everything and translate the code from Spanish to English for better understanding to the public.
 
 Creator of the proof mentioned:
 I do not know who exactly discovered the proofs mentioned in this repo, however, this is not something that is new and this proof had been proven before by other people. This is simply a different way of approaching the proof.
